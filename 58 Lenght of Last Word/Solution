@@ -1,0 +1,11 @@
+class Solution:
+    def lengthOfLastWord(self, s: str) -> int:
+        count = 0
+        for j in range(len(s), 0, -1):
+            if s[j-1] != ' ':
+                count += 1
+                if s[j-2] == ' ':
+                    return count
+                else:
+                    continue
+        return count
