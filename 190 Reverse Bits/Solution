@@ -1,0 +1,9 @@
+class Solution:
+    def reverseBits(self, n: int) -> int:
+        binary = f"{n:032b}"
+        a = str(binary)
+        flipped = ''
+        for i in range(len(a)-1,-1,-1):
+            flipped += a[i]
+        print(flipped)
+        return int(flipped, 2)
